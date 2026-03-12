@@ -1,0 +1,137 @@
+/* pages/recharge/index.wxss */
+.container {
+  padding: 40rpx;
+  background-color: #F6F6F6;
+  min-height: 100vh;
+}
+
+.section-title {
+  font-size: 36rpx;
+  font-weight: bold;
+  color: #333333;
+  margin-bottom: 40rpx;
+  width: 100%;
+  text-align: left;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30rpx;
+  width: 100%;
+  margin-bottom: 60rpx;
+}
+
+.grid-item {
+  background-color: white;
+  border-radius: 16rpx;
+  height: 120rpx;
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.05);
+  border: 4rpx solid transparent;
+  transition: all 0.3s;
+}
+
+.grid-item.active {
+  border-color: #1E90FF;
+  background-color: rgba(30, 144, 255, 0.1);
+}
+
+.currency {
+  font-size: 32rpx;
+  color: #666;
+  margin-right: 8rpx;
+}
+
+.amount-val {
+  font-size: 48rpx;
+  font-weight: 500;
+  color: #333;
+}
+
+.grid-item.active .currency,
+.grid-item.active .amount-val {
+  color: #1E90FF;
+}
+
+.custom-input-container {
+  width: 100%;
+  margin-bottom: 80rpx;
+}
+
+.input-label {
+  font-size: 32rpx;
+  color: #333;
+  margin-bottom: 20rpx;
+  display: block;
+  font-weight: 500;
+}
+
+.input-wrapper {
+  background-color: white;
+  border-radius: 16rpx;
+  height: 100rpx;
+  display: flex;
+  align-items: center;
+  padding: 0 30rpx;
+  box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.05);
+  border: 4rpx solid transparent;
+  transition: all 0.3s;
+}
+
+.input-wrapper.active {
+  border-color: #1E90FF;
+}
+
+.currency-symbol {
+  font-size: 40rpx;
+  color: #333;
+  margin-right: 16rpx;
+}
+
+.custom-input {
+  flex: 1;
+  height: 100%;
+  font-size: 40rpx;
+  color: #333;
+}
+
+.pay-btn-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.pay-btn {
+  width: 100% !important;
+  height: 96rpx;
+  border-radius: 48rpx;
+  background-color: #1E90FF;
+  color: white;
+  font-size: 36rpx;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 8rpx 20rpx rgba(30, 144, 255, 0.3);
+  margin-bottom: 30rpx !important;
+}
+
+.pay-btn:active {
+  background-color: #187bcd;
+}
+
+button[disabled] {
+  opacity: 0.6;
+  background-color: #cccccc !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+}
+
+.tips {
+  font-size: 24rpx;
+  color: #999;
+}

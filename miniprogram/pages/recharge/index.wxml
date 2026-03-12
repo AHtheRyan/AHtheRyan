@@ -1,0 +1,39 @@
+<!--pages/recharge/index.wxml-->
+<view class="container">
+
+  <view class="section-title">选择充值金额</view>
+
+  <view class="grid-container">
+    <view
+      wx:for="{{amounts}}"
+      wx:key="*this"
+      class="grid-item {{selectedAmount === item ? 'active' : ''}}"
+      bindtap="selectAmount"
+      data-amount="{{item}}">
+      <text class="currency">¥</text>
+      <text class="amount-val">{{item}}</text>
+    </view>
+  </view>
+
+  <view class="custom-input-container">
+    <text class="input-label">其他金额</text>
+    <view class="input-wrapper {{customAmount !== '' ? 'active' : ''}}">
+      <text class="currency-symbol">¥</text>
+      <input
+        class="custom-input"
+        type="digit"
+        placeholder="请输入充值金额"
+        value="{{customAmount}}"
+        bindinput="onCustomAmountInput"
+      />
+    </view>
+  </view>
+
+  <view class="pay-btn-container">
+    <button class="pay-btn" bindtap="handlePay" disabled="{{loading}}">
+      {{loading ? '正在充值...' : '确认充值'}}
+    </button>
+    <text class="tips">注：当前为模拟充值系统，不产生实际扣款</text>
+  </view>
+
+</view>

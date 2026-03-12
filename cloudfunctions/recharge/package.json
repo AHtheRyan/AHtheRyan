@@ -1,0 +1,9 @@
+{
+  "name": "recharge",
+  "version": "1.0.0",
+  "description": "模拟充值逻辑并更新余额",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "~2.6.3"
+  }
+}
